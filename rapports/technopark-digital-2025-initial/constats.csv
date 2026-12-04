@@ -1,0 +1,3 @@
+﻿rang;test_id;niveau;score;gravite;facteur_montant;facteur_recurrence;date;num_piece;tiers;utilisateur;montant;motif;description;cle;references
+1;T12;Élevé;24.0;4;3;1.0;;;;r.tazi;;Cumul de 2 droits incompatibles;Le compte r.tazi (Reda Tazi) cumule les droits : création de fournisseur + paiement. Paiements fournisseurs saisis avec ce compte sur l'exercice : 0,00 MAD (0 pièces).;T12|r.tazi;r.tazi
+2;T05;Moyen;8.0;2;2;1.0;2025-05-14;BQ-2025-0098;FRN-002;r.jettou;30000.0;Montant rond;Paiement fournisseur BQ-2025-0098 du 14/05/2025 pour 30 000 00 MAD (multiple de 1 000 MAD), tiers FRN-002, saisie par r.jettou.;T05|BQ-2025-0098;BQ-2025-0098
