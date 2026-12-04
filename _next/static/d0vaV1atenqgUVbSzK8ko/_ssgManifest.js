@@ -1,1 +1,0 @@
-self.__SSG_MANIFEST=new Set(["\u002Fmissions\u002F[id]","\u002Fmissions\u002F[id]\u002Fconstats\u002F[cid]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
